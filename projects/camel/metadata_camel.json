@@ -1,0 +1,17 @@
+{
+  "project_url": "https://github.com/apache/camel.git",
+  "jastg_version": "1.0.0",
+  "python_version": "3.14.3 (main, Feb 13 2026, 15:31:44) [GCC 15.2.1 20260209]",
+  "platform": "Linux-6.18.9-arch1-2-x86_64-with-glibc2.43",
+  "javalang_version": "0.13.0",
+  "networkx_version": "3.6.1",
+  "config_hash": "64a54880facc9f032efeba7c1ddef9f477ac33526570fb2079928b2b9b53a956",
+  "run_date": "2026-02-23T14:01:55.061597+00:00",
+  "commit_hash": "069410104f0fb8f570f1e6d3a6dfddad67d01a38",
+  "num_classes": 29695,
+  "num_edges": 86754,
+  "total_java_files": 24679,
+  "parse_errors": 986,
+  "directed": true,
+  "weighted": true
+}

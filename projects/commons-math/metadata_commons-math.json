@@ -1,0 +1,17 @@
+{
+  "project_url": "https://github.com/apache/commons-math.git",
+  "jastg_version": "1.0.0",
+  "python_version": "3.14.3 (main, Feb 13 2026, 15:31:44) [GCC 15.2.1 20260209]",
+  "platform": "Linux-6.18.9-arch1-2-x86_64-with-glibc2.43",
+  "javalang_version": "0.13.0",
+  "networkx_version": "3.6.1",
+  "config_hash": "c75268c2c65859465adce2aeb0f62a20a58292185b69019c255ba4cd980fdd3d",
+  "run_date": "2026-02-23T14:02:25.013237+00:00",
+  "commit_hash": "39ca2ebfff3ae273e29a87fe63ccbd5782c1d3b4",
+  "num_classes": 1279,
+  "num_edges": 5127,
+  "total_java_files": 1087,
+  "parse_errors": 1,
+  "directed": true,
+  "weighted": true
+}

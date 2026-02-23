@@ -1,0 +1,17 @@
+{
+  "project_url": "https://github.com/apache/tika.git",
+  "jastg_version": "1.0.0",
+  "python_version": "3.14.3 (main, Feb 13 2026, 15:31:44) [GCC 15.2.1 20260209]",
+  "platform": "Linux-6.18.9-arch1-2-x86_64-with-glibc2.43",
+  "javalang_version": "0.13.0",
+  "networkx_version": "3.6.1",
+  "config_hash": "f69f6da64caf6515a048c5a8c2db3488bf6f21d615ac092731ba6866b3a1ad4a",
+  "run_date": "2026-02-23T14:06:48.587715+00:00",
+  "commit_hash": "d49b6d1d3992b12b7b216a4f56e758d8eac31344",
+  "num_classes": 2174,
+  "num_edges": 7230,
+  "total_java_files": 1901,
+  "parse_errors": 76,
+  "directed": true,
+  "weighted": true
+}

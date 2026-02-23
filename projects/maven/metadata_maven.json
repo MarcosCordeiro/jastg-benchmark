@@ -1,0 +1,17 @@
+{
+  "project_url": "https://github.com/apache/maven.git",
+  "jastg_version": "1.0.0",
+  "python_version": "3.14.3 (main, Feb 13 2026, 15:31:44) [GCC 15.2.1 20260209]",
+  "platform": "Linux-6.18.9-arch1-2-x86_64-with-glibc2.43",
+  "javalang_version": "0.13.0",
+  "networkx_version": "3.6.1",
+  "config_hash": "77d73705cb3a10b3b05aa9691064c06b611c1e58e8f36ebfbb923b6eb1b0cf92",
+  "run_date": "2026-02-23T14:06:11.504836+00:00",
+  "commit_hash": "71bd10f28c50a915a68cf04a18fe083655a6a833",
+  "num_classes": 3024,
+  "num_edges": 6900,
+  "total_java_files": 3080,
+  "parse_errors": 225,
+  "directed": true,
+  "weighted": true
+}

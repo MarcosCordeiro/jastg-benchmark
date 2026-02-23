@@ -1,0 +1,17 @@
+{
+  "project_url": "https://github.com/junit-team/junit5.git",
+  "jastg_version": "1.0.0",
+  "python_version": "3.14.3 (main, Feb 13 2026, 15:31:44) [GCC 15.2.1 20260209]",
+  "platform": "Linux-6.18.9-arch1-2-x86_64-with-glibc2.43",
+  "javalang_version": "0.13.0",
+  "networkx_version": "3.6.1",
+  "config_hash": "2e13ca7420c1d4e5a7a9ff5a23d232d773979c9bd8248d2003bd877eebfeb4d6",
+  "run_date": "2026-02-23T14:04:32.598278+00:00",
+  "commit_hash": "e92b40555675d1042cc295d139673d522e3b07dd",
+  "num_classes": 2347,
+  "num_edges": 3665,
+  "total_java_files": 1715,
+  "parse_errors": 300,
+  "directed": true,
+  "weighted": true
+}

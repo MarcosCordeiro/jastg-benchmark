@@ -1,0 +1,17 @@
+{
+  "project_url": "https://github.com/square/retrofit.git",
+  "jastg_version": "1.0.0",
+  "python_version": "3.14.3 (main, Feb 13 2026, 15:31:44) [GCC 15.2.1 20260209]",
+  "platform": "Linux-6.18.9-arch1-2-x86_64-with-glibc2.43",
+  "javalang_version": "0.13.0",
+  "networkx_version": "3.6.1",
+  "config_hash": "7d376958dc3464b76a03243c3adf51ef4c553625b67e2b88d8dea1a187cda125",
+  "run_date": "2026-02-23T14:06:36.130781+00:00",
+  "commit_hash": "ee21a7aff2f8e7be1ffe81b27eca4b77e3e783a9",
+  "num_classes": 510,
+  "num_edges": 1363,
+  "total_java_files": 306,
+  "parse_errors": 0,
+  "directed": true,
+  "weighted": true
+}

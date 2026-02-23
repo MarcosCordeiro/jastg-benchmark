@@ -1,0 +1,17 @@
+{
+  "project_url": "https://github.com/eclipse/eclipse-collections.git",
+  "jastg_version": "1.0.0",
+  "python_version": "3.14.3 (main, Feb 13 2026, 15:31:44) [GCC 15.2.1 20260209]",
+  "platform": "Linux-6.18.9-arch1-2-x86_64-with-glibc2.43",
+  "javalang_version": "0.13.0",
+  "networkx_version": "3.6.1",
+  "config_hash": "d23d37abfede44866180e2e8a1afe746481464bc1b81dbfa52b13d80897fedb9",
+  "run_date": "2026-02-23T14:02:48.698385+00:00",
+  "commit_hash": "7070213d39c0015a6e483b10817da0d08aa77d8d",
+  "num_classes": 3169,
+  "num_edges": 14804,
+  "total_java_files": 2697,
+  "parse_errors": 3,
+  "directed": true,
+  "weighted": true
+}

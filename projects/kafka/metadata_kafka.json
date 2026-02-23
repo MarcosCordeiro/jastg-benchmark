@@ -1,0 +1,17 @@
+{
+  "project_url": "https://github.com/apache/kafka.git",
+  "jastg_version": "1.0.0",
+  "python_version": "3.14.3 (main, Feb 13 2026, 15:31:44) [GCC 15.2.1 20260209]",
+  "platform": "Linux-6.18.9-arch1-2-x86_64-with-glibc2.43",
+  "javalang_version": "0.13.0",
+  "networkx_version": "3.6.1",
+  "config_hash": "c2513890d5a1a9fec16b2d567dda9169b7d31f20a0e1821d318c51f5b6bffffe",
+  "run_date": "2026-02-23T14:05:39.884705+00:00",
+  "commit_hash": "4d4938cf1f1b273cfc9cc280db4782635aa75c09",
+  "num_classes": 6962,
+  "num_edges": 38386,
+  "total_java_files": 5718,
+  "parse_errors": 382,
+  "directed": true,
+  "weighted": true
+}

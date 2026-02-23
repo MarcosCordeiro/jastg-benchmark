@@ -1,0 +1,17 @@
+{
+  "project_url": "https://github.com/pmd/pmd.git",
+  "jastg_version": "1.0.0",
+  "python_version": "3.14.3 (main, Feb 13 2026, 15:31:44) [GCC 15.2.1 20260209]",
+  "platform": "Linux-6.18.9-arch1-2-x86_64-with-glibc2.43",
+  "javalang_version": "0.13.0",
+  "networkx_version": "3.6.1",
+  "config_hash": "26c5d5383368efec41d483a63b3381c6a0019e449e5b30cdbdbb1e1708f36000",
+  "run_date": "2026-02-23T14:06:34.301967+00:00",
+  "commit_hash": "2d7ff1a7272d447e598fc44418467eba7f556aaa",
+  "num_classes": 3475,
+  "num_edges": 12765,
+  "total_java_files": 3055,
+  "parse_errors": 125,
+  "directed": true,
+  "weighted": true
+}

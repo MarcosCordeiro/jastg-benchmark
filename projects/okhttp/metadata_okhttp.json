@@ -1,0 +1,17 @@
+{
+  "project_url": "https://github.com/square/okhttp.git",
+  "jastg_version": "1.0.0",
+  "python_version": "3.14.3 (main, Feb 13 2026, 15:31:44) [GCC 15.2.1 20260209]",
+  "platform": "Linux-6.18.9-arch1-2-x86_64-with-glibc2.43",
+  "javalang_version": "0.13.0",
+  "networkx_version": "3.6.1",
+  "config_hash": "d2021a5ddbfb4ef5523b44aa028e9e8d4c3249c18eeb6341be2fc14037412606",
+  "run_date": "2026-02-23T14:06:15.371153+00:00",
+  "commit_hash": "2ece5518a26cc78e90c1b3a729d10747bdc6ea7d",
+  "num_classes": 74,
+  "num_edges": 29,
+  "total_java_files": 71,
+  "parse_errors": 15,
+  "directed": true,
+  "weighted": true
+}

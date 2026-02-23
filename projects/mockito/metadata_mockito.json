@@ -1,0 +1,17 @@
+{
+  "project_url": "https://github.com/mockito/mockito.git",
+  "jastg_version": "1.0.0",
+  "python_version": "3.14.3 (main, Feb 13 2026, 15:31:44) [GCC 15.2.1 20260209]",
+  "platform": "Linux-6.18.9-arch1-2-x86_64-with-glibc2.43",
+  "javalang_version": "0.13.0",
+  "networkx_version": "3.6.1",
+  "config_hash": "5f8a24e237f50e56e9020f4a2f6a5f0f57f2477b38d23ea9a5e2cc67502a4d0f",
+  "run_date": "2026-02-23T14:06:15.080420+00:00",
+  "commit_hash": "25f13951d35ca391ee50207e6c564f3e869f3d91",
+  "num_classes": 1791,
+  "num_edges": 3383,
+  "total_java_files": 994,
+  "parse_errors": 5,
+  "directed": true,
+  "weighted": true
+}

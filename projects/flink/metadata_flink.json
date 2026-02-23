@@ -1,0 +1,17 @@
+{
+  "project_url": "https://github.com/apache/flink.git",
+  "jastg_version": "1.0.0",
+  "python_version": "3.14.3 (main, Feb 13 2026, 15:31:44) [GCC 15.2.1 20260209]",
+  "platform": "Linux-6.18.9-arch1-2-x86_64-with-glibc2.43",
+  "javalang_version": "0.13.0",
+  "networkx_version": "3.6.1",
+  "config_hash": "5b094dd2d60868739603a81a515dc32120b59e742a315b10250348078a63cd85",
+  "run_date": "2026-02-23T14:04:22.780334+00:00",
+  "commit_hash": "fdc2686e33d8dd1a338e3cc1432a6b8b2cad6d71",
+  "num_classes": 21078,
+  "num_edges": 114462,
+  "total_java_files": 14424,
+  "parse_errors": 246,
+  "directed": true,
+  "weighted": true
+}

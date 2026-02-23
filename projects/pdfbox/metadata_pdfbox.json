@@ -1,0 +1,17 @@
+{
+  "project_url": "https://github.com/apache/pdfbox.git",
+  "jastg_version": "1.0.0",
+  "python_version": "3.14.3 (main, Feb 13 2026, 15:31:44) [GCC 15.2.1 20260209]",
+  "platform": "Linux-6.18.9-arch1-2-x86_64-with-glibc2.43",
+  "javalang_version": "0.13.0",
+  "networkx_version": "3.6.1",
+  "config_hash": "9682a9850c2b449c9ae14db2554b201805a81d56ec75043a998e643344262f50",
+  "run_date": "2026-02-23T14:06:24.644013+00:00",
+  "commit_hash": "0c4b77bc7dea18c0817e5c6299783f41d23cff49",
+  "num_classes": 1418,
+  "num_edges": 6930,
+  "total_java_files": 1289,
+  "parse_errors": 10,
+  "directed": true,
+  "weighted": true
+}

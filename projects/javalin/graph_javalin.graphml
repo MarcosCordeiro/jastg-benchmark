@@ -1,0 +1,841 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d21" for="edge" attr.name="weight" attr.type="long" />
+  <key id="d20" for="node" attr.name="NOA" attr.type="long" />
+  <key id="d19" for="node" attr.name="NOM" attr.type="long" />
+  <key id="d18" for="node" attr.name="RFC" attr.type="long" />
+  <key id="d17" for="node" attr.name="CBO" attr.type="long" />
+  <key id="d16" for="node" attr.name="LCOM4" attr.type="long" />
+  <key id="d15" for="node" attr.name="label" attr.type="string" />
+  <key id="d14" for="graph" attr.name="weighted" attr.type="boolean" />
+  <key id="d13" for="graph" attr.name="directed" attr.type="boolean" />
+  <key id="d12" for="graph" attr.name="parse_errors" attr.type="long" />
+  <key id="d11" for="graph" attr.name="total_java_files" attr.type="long" />
+  <key id="d10" for="graph" attr.name="num_edges" attr.type="long" />
+  <key id="d9" for="graph" attr.name="num_classes" attr.type="long" />
+  <key id="d8" for="graph" attr.name="commit_hash" attr.type="string" />
+  <key id="d7" for="graph" attr.name="run_date" attr.type="string" />
+  <key id="d6" for="graph" attr.name="config_hash" attr.type="string" />
+  <key id="d5" for="graph" attr.name="networkx_version" attr.type="string" />
+  <key id="d4" for="graph" attr.name="javalang_version" attr.type="string" />
+  <key id="d3" for="graph" attr.name="platform" attr.type="string" />
+  <key id="d2" for="graph" attr.name="python_version" attr.type="string" />
+  <key id="d1" for="graph" attr.name="jastg_version" attr.type="string" />
+  <key id="d0" for="graph" attr.name="project_url" attr.type="string" />
+  <graph edgedefault="directed">
+    <node id="1">
+      <data key="d15">javalin/io.javalin.Javalin</data>
+      <data key="d16">1</data>
+      <data key="d17">0</data>
+      <data key="d18">21</data>
+      <data key="d19">10</data>
+      <data key="d20">3</data>
+    </node>
+    <node id="15">
+      <data key="d15">javalin/io.javalin.apibuilder.EndpointGroup</data>
+      <data key="d16">1</data>
+      <data key="d17">0</data>
+      <data key="d18">1</data>
+      <data key="d19">1</data>
+      <data key="d20">0</data>
+    </node>
+    <node id="40">
+      <data key="d15">javalin/io.javalin.http.ExceptionHandler</data>
+      <data key="d16">1</data>
+      <data key="d17">0</data>
+      <data key="d18">1</data>
+      <data key="d19">1</data>
+      <data key="d20">0</data>
+    </node>
+    <node id="41">
+      <data key="d15">javalin/io.javalin.http.Handler</data>
+      <data key="d16">1</data>
+      <data key="d17">0</data>
+      <data key="d18">1</data>
+      <data key="d19">1</data>
+      <data key="d20">0</data>
+    </node>
+    <node id="42">
+      <data key="d15">javalin/io.javalin.http.RequestLogger</data>
+      <data key="d16">1</data>
+      <data key="d17">0</data>
+      <data key="d18">1</data>
+      <data key="d19">1</data>
+      <data key="d20">0</data>
+    </node>
+    <node id="43">
+      <data key="d15">javalin/io.javalin.http.staticfiles.ResourceHandler</data>
+      <data key="d16">1</data>
+      <data key="d17">0</data>
+      <data key="d18">5</data>
+      <data key="d19">5</data>
+      <data key="d20">0</data>
+    </node>
+    <node id="69">
+      <data key="d15">javalin/io.javalin.util.function.ThrowingConsumer</data>
+      <data key="d16">1</data>
+      <data key="d17">0</data>
+      <data key="d18">1</data>
+      <data key="d19">1</data>
+      <data key="d20">0</data>
+    </node>
+    <node id="70">
+      <data key="d15">javalin/io.javalin.util.function.ThrowingRunnable</data>
+      <data key="d16">1</data>
+      <data key="d17">0</data>
+      <data key="d18">1</data>
+      <data key="d19">1</data>
+      <data key="d20">0</data>
+    </node>
+    <node id="71">
+      <data key="d15">javalin/io.javalin.vue.VueDependencyResolver</data>
+      <data key="d16">1</data>
+      <data key="d17">0</data>
+      <data key="d18">22</data>
+      <data key="d19">3</data>
+      <data key="d20">5</data>
+    </node>
+    <node id="72">
+      <data key="d15">javalin/io.javalin.websocket.WsConfig</data>
+      <data key="d16">6</data>
+      <data key="d17">1</data>
+      <data key="d18">6</data>
+      <data key="d19">6</data>
+      <data key="d20">6</data>
+    </node>
+    <node id="73">
+      <data key="d15">javalin/io.javalin.websocket.WsExceptionHandler</data>
+      <data key="d16">1</data>
+      <data key="d17">0</data>
+      <data key="d18">1</data>
+      <data key="d19">1</data>
+      <data key="d20">0</data>
+    </node>
+    <node id="74">
+      <data key="d15">javalin/io.javalin.websocket.WsUpgradeLogger</data>
+      <data key="d16">1</data>
+      <data key="d17">0</data>
+      <data key="d18">1</data>
+      <data key="d19">1</data>
+      <data key="d20">0</data>
+    </node>
+    <node id="2">
+      <data key="d15">javalin/io.javalin.TestApiBuilderWebSocket</data>
+      <data key="d16">1</data>
+      <data key="d17">1</data>
+      <data key="d18">15</data>
+      <data key="d19">1</data>
+      <data key="d20">0</data>
+    </node>
+    <node id="3">
+      <data key="d15">javalin/io.javalin.TestClose_Java</data>
+      <data key="d16">1</data>
+      <data key="d17">2</data>
+      <data key="d18">18</data>
+      <data key="d19">3</data>
+      <data key="d20">0</data>
+    </node>
+    <node id="4">
+      <data key="d15">javalin/io.javalin.TestContextHandlerType</data>
+      <data key="d16">1</data>
+      <data key="d17">2</data>
+      <data key="d18">13</data>
+      <data key="d19">1</data>
+      <data key="d20">0</data>
+    </node>
+    <node id="5">
+      <data key="d15">javalin/io.javalin.TestGracefulShutdown</data>
+      <data key="d16">2</data>
+      <data key="d17">1</data>
+      <data key="d18">26</data>
+      <data key="d19">7</data>
+      <data key="d20">2</data>
+    </node>
+    <node id="6">
+      <data key="d15">javalin/io.javalin.TestJavalinInstanceAndConfigApi_Java</data>
+      <data key="d16">1</data>
+      <data key="d17">2</data>
+      <data key="d18">44</data>
+      <data key="d19">1</data>
+      <data key="d20">0</data>
+    </node>
+    <node id="7">
+      <data key="d15">javalin/io.javalin.TestPublicApi_Java</data>
+      <data key="d16">1</data>
+      <data key="d17">5</data>
+      <data key="d18">115</data>
+      <data key="d19">1</data>
+      <data key="d20">0</data>
+    </node>
+    <node id="9">
+      <data key="d15">javalin/io.javalin.TestPublicApi_Java$TestContextPlugin</data>
+      <data key="d16">1</data>
+      <data key="d17">0</data>
+      <data key="d18">2</data>
+      <data key="d19">1</data>
+      <data key="d20">0</data>
+    </node>
+    <node id="11">
+      <data key="d15">javalin/io.javalin.TestPublicApi_Java$UserController</data>
+      <data key="d16">1</data>
+      <data key="d17">1</data>
+      <data key="d18">6</data>
+      <data key="d19">6</data>
+      <data key="d20">0</data>
+    </node>
+    <node id="8">
+      <data key="d15">javalin/io.javalin.TestPublicApi_Java$MyObject</data>
+      <data key="d16">1</data>
+      <data key="d17">0</data>
+      <data key="d18">0</data>
+      <data key="d19">0</data>
+      <data key="d20">1</data>
+    </node>
+    <node id="10">
+      <data key="d15">javalin/io.javalin.TestPublicApi_Java$User</data>
+      <data key="d16">1</data>
+      <data key="d17">0</data>
+      <data key="d18">0</data>
+      <data key="d19">0</data>
+      <data key="d20">0</data>
+    </node>
+    <node id="12">
+      <data key="d15">javalin/io.javalin.TestRequest_Java</data>
+      <data key="d16">1</data>
+      <data key="d17">1</data>
+      <data key="d18">9</data>
+      <data key="d19">1</data>
+      <data key="d20">0</data>
+    </node>
+    <node id="13">
+      <data key="d15">javalin/io.javalin.TestValidation_Java</data>
+      <data key="d16">1</data>
+      <data key="d17">2</data>
+      <data key="d18">25</data>
+      <data key="d19">4</data>
+      <data key="d20">0</data>
+    </node>
+    <node id="14">
+      <data key="d15">javalin/io.javalin.TestValidation_Java$CustomException</data>
+      <data key="d16">1</data>
+      <data key="d17">0</data>
+      <data key="d18">0</data>
+      <data key="d19">0</data>
+      <data key="d20">0</data>
+    </node>
+    <node id="17">
+      <data key="d15">javalin/io.javalin.examples.CopilotInstructionsPatternValidation</data>
+      <data key="d16">1</data>
+      <data key="d17">1</data>
+      <data key="d18">53</data>
+      <data key="d19">16</data>
+      <data key="d20">0</data>
+    </node>
+    <node id="18">
+      <data key="d15">javalin/io.javalin.examples.CopilotInstructionsPatternValidation$TestPlugin</data>
+      <data key="d16">1</data>
+      <data key="d17">0</data>
+      <data key="d18">2</data>
+      <data key="d19">1</data>
+      <data key="d20">0</data>
+    </node>
+    <node id="19">
+      <data key="d15">javalin/io.javalin.examples.CopilotInstructionsPatternValidation$TestPlugin$Config</data>
+      <data key="d16">1</data>
+      <data key="d17">0</data>
+      <data key="d18">0</data>
+      <data key="d19">0</data>
+      <data key="d20">2</data>
+    </node>
+    <node id="20">
+      <data key="d15">javalin/io.javalin.examples.FileUploadExample</data>
+      <data key="d16">1</data>
+      <data key="d17">1</data>
+      <data key="d18">11</data>
+      <data key="d19">1</data>
+      <data key="d20">0</data>
+    </node>
+    <node id="21">
+      <data key="d15">javalin/io.javalin.examples.HelloWorld</data>
+      <data key="d16">1</data>
+      <data key="d17">1</data>
+      <data key="d18">5</data>
+      <data key="d19">1</data>
+      <data key="d20">0</data>
+    </node>
+    <node id="22">
+      <data key="d15">javalin/io.javalin.examples.HelloWorldApi</data>
+      <data key="d16">1</data>
+      <data key="d17">1</data>
+      <data key="d18">9</data>
+      <data key="d19">1</data>
+      <data key="d20">0</data>
+    </node>
+    <node id="23">
+      <data key="d15">javalin/io.javalin.examples.HelloWorldAsync</data>
+      <data key="d16">1</data>
+      <data key="d17">1</data>
+      <data key="d18">9</data>
+      <data key="d19">1</data>
+      <data key="d20">0</data>
+    </node>
+    <node id="24">
+      <data key="d15">javalin/io.javalin.examples.HelloWorldAuth</data>
+      <data key="d16">1</data>
+      <data key="d17">1</data>
+      <data key="d18">14</data>
+      <data key="d19">1</data>
+      <data key="d20">0</data>
+    </node>
+    <node id="25">
+      <data key="d15">javalin/io.javalin.examples.HelloWorldBasicAuth</data>
+      <data key="d16">1</data>
+      <data key="d17">1</data>
+      <data key="d18">6</data>
+      <data key="d19">1</data>
+      <data key="d20">0</data>
+    </node>
+    <node id="26">
+      <data key="d15">javalin/io.javalin.examples.HelloWorldCors</data>
+      <data key="d16">1</data>
+      <data key="d17">1</data>
+      <data key="d18">12</data>
+      <data key="d19">1</data>
+      <data key="d20">0</data>
+    </node>
+    <node id="27">
+      <data key="d15">javalin/io.javalin.examples.HelloWorldCustomJsonMapper</data>
+      <data key="d16">1</data>
+      <data key="d17">1</data>
+      <data key="d18">9</data>
+      <data key="d19">1</data>
+      <data key="d20">0</data>
+    </node>
+    <node id="28">
+      <data key="d15">javalin/io.javalin.examples.HelloWorldFuture</data>
+      <data key="d16">1</data>
+      <data key="d17">1</data>
+      <data key="d18">9</data>
+      <data key="d19">1</data>
+      <data key="d20">0</data>
+    </node>
+    <node id="29">
+      <data key="d15">javalin/io.javalin.examples.HelloWorldPlugin</data>
+      <data key="d16">1</data>
+      <data key="d17">2</data>
+      <data key="d18">8</data>
+      <data key="d19">1</data>
+      <data key="d20">0</data>
+    </node>
+    <node id="37">
+      <data key="d15">javalin/io.javalin.examples.JRate</data>
+      <data key="d16">1</data>
+      <data key="d17">2</data>
+      <data key="d18">1</data>
+      <data key="d19">1</data>
+      <data key="d20">1</data>
+    </node>
+    <node id="38">
+      <data key="d15">javalin/io.javalin.examples.JRate$Config</data>
+      <data key="d16">1</data>
+      <data key="d17">0</data>
+      <data key="d18">0</data>
+      <data key="d19">0</data>
+      <data key="d20">1</data>
+    </node>
+    <node id="39">
+      <data key="d15">javalin/io.javalin.examples.JRate$Extension</data>
+      <data key="d16">1</data>
+      <data key="d17">0</data>
+      <data key="d18">3</data>
+      <data key="d19">1</data>
+      <data key="d20">1</data>
+    </node>
+    <node id="30">
+      <data key="d15">javalin/io.javalin.examples.HelloWorldSecure</data>
+      <data key="d16">1</data>
+      <data key="d17">1</data>
+      <data key="d18">13</data>
+      <data key="d19">2</data>
+      <data key="d20">0</data>
+    </node>
+    <node id="31">
+      <data key="d15">javalin/io.javalin.examples.HelloWorldServlet</data>
+      <data key="d16">1</data>
+      <data key="d17">1</data>
+      <data key="d18">10</data>
+      <data key="d19">1</data>
+      <data key="d20">0</data>
+    </node>
+    <node id="32">
+      <data key="d15">javalin/io.javalin.examples.HelloWorldSse</data>
+      <data key="d16">1</data>
+      <data key="d17">1</data>
+      <data key="d18">12</data>
+      <data key="d19">1</data>
+      <data key="d20">0</data>
+    </node>
+    <node id="33">
+      <data key="d15">javalin/io.javalin.examples.HelloWorldStaticFiles</data>
+      <data key="d16">1</data>
+      <data key="d17">1</data>
+      <data key="d18">4</data>
+      <data key="d19">1</data>
+      <data key="d20">0</data>
+    </node>
+    <node id="34">
+      <data key="d15">javalin/io.javalin.examples.HelloWorldStaticFiles_external</data>
+      <data key="d16">1</data>
+      <data key="d17">1</data>
+      <data key="d18">4</data>
+      <data key="d19">1</data>
+      <data key="d20">0</data>
+    </node>
+    <node id="35">
+      <data key="d15">javalin/io.javalin.examples.HelloWorldStaticFiles_linked</data>
+      <data key="d16">1</data>
+      <data key="d17">1</data>
+      <data key="d18">10</data>
+      <data key="d19">2</data>
+      <data key="d20">0</data>
+    </node>
+    <node id="36">
+      <data key="d15">javalin/io.javalin.examples.HelloWorldWebSockets</data>
+      <data key="d16">1</data>
+      <data key="d17">1</data>
+      <data key="d18">14</data>
+      <data key="d19">1</data>
+      <data key="d20">0</data>
+    </node>
+    <node id="44">
+      <data key="d15">javalin/io.javalin.javalinvue.TestJavalinVueHandler</data>
+      <data key="d16">1</data>
+      <data key="d17">0</data>
+      <data key="d18">11</data>
+      <data key="d19">4</data>
+      <data key="d20">0</data>
+    </node>
+    <node id="45">
+      <data key="d15">javalin/io.javalin.javalinvue.TestJavalinVueResolution</data>
+      <data key="d16">1</data>
+      <data key="d17">0</data>
+      <data key="d18">13</data>
+      <data key="d19">7</data>
+      <data key="d20">0</data>
+    </node>
+    <node id="47">
+      <data key="d15">javalin/io.javalin.performance.PathMatcherBenchmark</data>
+      <data key="d16">1</data>
+      <data key="d17">1</data>
+      <data key="d18">19</data>
+      <data key="d19">6</data>
+      <data key="d20">2</data>
+    </node>
+    <node id="46">
+      <data key="d15">javalin/io.javalin.performance.OldPathMatcher</data>
+      <data key="d16">1</data>
+      <data key="d17">0</data>
+      <data key="d18">9</data>
+      <data key="d19">3</data>
+      <data key="d20">1</data>
+    </node>
+    <node id="48">
+      <data key="d15">javalin/io.javalin.performance.SimpleAsyncTest</data>
+      <data key="d16">1</data>
+      <data key="d17">1</data>
+      <data key="d18">31</data>
+      <data key="d19">4</data>
+      <data key="d20">1</data>
+    </node>
+    <node id="49">
+      <data key="d15">javalin/io.javalin.routeoverview.TestRouteOverviewInJava</data>
+      <data key="d16">1</data>
+      <data key="d17">3</data>
+      <data key="d18">7</data>
+      <data key="d19">3</data>
+      <data key="d20">1</data>
+    </node>
+    <node id="50">
+      <data key="d15">javalin/io.javalin.routeoverview.TestRouteOverviewInJava$InnerHandlerImplementation</data>
+      <data key="d16">1</data>
+      <data key="d17">1</data>
+      <data key="d18">1</data>
+      <data key="d19">1</data>
+      <data key="d20">0</data>
+    </node>
+    <node id="51">
+      <data key="d15">javalin/io.javalin.routeoverview.VisualTest</data>
+      <data key="d16">1</data>
+      <data key="d17">6</data>
+      <data key="d18">25</data>
+      <data key="d19">4</data>
+      <data key="d20">1</data>
+    </node>
+    <node id="54">
+      <data key="d15">javalin/io.javalin.routeoverview.VisualTest$ImplementingClass</data>
+      <data key="d16">1</data>
+      <data key="d17">1</data>
+      <data key="d18">1</data>
+      <data key="d19">1</data>
+      <data key="d20">0</data>
+    </node>
+    <node id="53">
+      <data key="d15">javalin/io.javalin.routeoverview.VisualTest$HandlerImplementation</data>
+      <data key="d16">1</data>
+      <data key="d17">1</data>
+      <data key="d18">1</data>
+      <data key="d19">1</data>
+      <data key="d20">0</data>
+    </node>
+    <node id="52">
+      <data key="d15">javalin/io.javalin.routeoverview.VisualTest$CrudHandlerImpl</data>
+      <data key="d16">1</data>
+      <data key="d17">0</data>
+      <data key="d18">5</data>
+      <data key="d19">5</data>
+      <data key="d20">0</data>
+    </node>
+    <node id="55">
+      <data key="d15">javalin/io.javalin.testing.JavalinTestUtil</data>
+      <data key="d16">1</data>
+      <data key="d17">5</data>
+      <data key="d18">37</data>
+      <data key="d19">26</data>
+      <data key="d20">0</data>
+    </node>
+    <node id="56">
+      <data key="d15">javalin/io.javalin.testing.NonSerializableObject</data>
+      <data key="d16">1</data>
+      <data key="d17">0</data>
+      <data key="d18">0</data>
+      <data key="d19">0</data>
+      <data key="d20">2</data>
+    </node>
+    <node id="57">
+      <data key="d15">javalin/io.javalin.testing.RunResult</data>
+      <data key="d16">1</data>
+      <data key="d17">0</data>
+      <data key="d18">0</data>
+      <data key="d19">0</data>
+      <data key="d20">2</data>
+    </node>
+    <node id="58">
+      <data key="d15">javalin/io.javalin.testing.SerializableObject</data>
+      <data key="d16">1</data>
+      <data key="d17">0</data>
+      <data key="d18">0</data>
+      <data key="d19">0</data>
+      <data key="d20">2</data>
+    </node>
+    <node id="59">
+      <data key="d15">javalin/io.javalin.testing.TestServlet</data>
+      <data key="d16">1</data>
+      <data key="d17">0</data>
+      <data key="d18">4</data>
+      <data key="d19">1</data>
+      <data key="d20">0</data>
+    </node>
+    <node id="60">
+      <data key="d15">javalin/io.javalin.testing.TestUtil</data>
+      <data key="d16">2</data>
+      <data key="d17">4</data>
+      <data key="d18">29</data>
+      <data key="d19">7</data>
+      <data key="d20">3</data>
+    </node>
+    <node id="61">
+      <data key="d15">javalin/io.javalin.testing.ThrowingBiConsumer</data>
+      <data key="d16">1</data>
+      <data key="d17">0</data>
+      <data key="d18">3</data>
+      <data key="d19">2</data>
+      <data key="d20">0</data>
+    </node>
+    <node id="62">
+      <data key="d15">javalin/io.javalin.testing.TypedException</data>
+      <data key="d16">1</data>
+      <data key="d17">0</data>
+      <data key="d18">1</data>
+      <data key="d19">1</data>
+      <data key="d20">0</data>
+    </node>
+    <node id="16">
+      <data key="d15">javalin/io.javalin.community.ssl.JavaAPITests</data>
+      <data key="d16">1</data>
+      <data key="d17">1</data>
+      <data key="d18">21</data>
+      <data key="d19">1</data>
+      <data key="d20">0</data>
+    </node>
+    <node id="67">
+      <data key="d15">javalin/io.javalin.testtools.TestCase</data>
+      <data key="d16">1</data>
+      <data key="d17">1</data>
+      <data key="d18">1</data>
+      <data key="d19">1</data>
+      <data key="d20">0</data>
+    </node>
+    <node id="63">
+      <data key="d15">javalin/io.javalin.testtools.JavaApp</data>
+      <data key="d16">1</data>
+      <data key="d17">1</data>
+      <data key="d18">0</data>
+      <data key="d19">0</data>
+      <data key="d20">1</data>
+    </node>
+    <node id="64">
+      <data key="d15">javalin/io.javalin.testtools.JavaApp$HelloController</data>
+      <data key="d16">1</data>
+      <data key="d17">0</data>
+      <data key="d18">2</data>
+      <data key="d19">1</data>
+      <data key="d20">0</data>
+    </node>
+    <node id="65">
+      <data key="d15">javalin/io.javalin.testtools.JavaTest</data>
+      <data key="d16">1</data>
+      <data key="d17">3</data>
+      <data key="d18">56</data>
+      <data key="d19">17</data>
+      <data key="d20">1</data>
+    </node>
+    <node id="66">
+      <data key="d15">javalin/io.javalin.testtools.JavaTest$MyJavaClass</data>
+      <data key="d16">1</data>
+      <data key="d17">0</data>
+      <data key="d18">0</data>
+      <data key="d19">0</data>
+      <data key="d20">2</data>
+    </node>
+    <node id="68">
+      <data key="d15">javalin/io.javalin.testtools.TestCookieIssue</data>
+      <data key="d16">1</data>
+      <data key="d17">1</data>
+      <data key="d18">15</data>
+      <data key="d19">2</data>
+      <data key="d20">0</data>
+    </node>
+    <edge source="72" target="74">
+      <data key="d21">2</data>
+    </edge>
+    <edge source="2" target="1">
+      <data key="d21">2</data>
+    </edge>
+    <edge source="3" target="1">
+      <data key="d21">6</data>
+    </edge>
+    <edge source="3" target="60">
+      <data key="d21">3</data>
+    </edge>
+    <edge source="4" target="1">
+      <data key="d21">1</data>
+    </edge>
+    <edge source="4" target="60">
+      <data key="d21">1</data>
+    </edge>
+    <edge source="5" target="1">
+      <data key="d21">10</data>
+    </edge>
+    <edge source="6" target="1">
+      <data key="d21">2</data>
+    </edge>
+    <edge source="6" target="72">
+      <data key="d21">1</data>
+    </edge>
+    <edge source="7" target="1">
+      <data key="d21">5</data>
+    </edge>
+    <edge source="7" target="8">
+      <data key="d21">1</data>
+    </edge>
+    <edge source="7" target="9">
+      <data key="d21">1</data>
+    </edge>
+    <edge source="7" target="10">
+      <data key="d21">3</data>
+    </edge>
+    <edge source="7" target="72">
+      <data key="d21">1</data>
+    </edge>
+    <edge source="11" target="72">
+      <data key="d21">1</data>
+    </edge>
+    <edge source="12" target="60">
+      <data key="d21">1</data>
+    </edge>
+    <edge source="13" target="14">
+      <data key="d21">1</data>
+    </edge>
+    <edge source="13" target="60">
+      <data key="d21">3</data>
+    </edge>
+    <edge source="17" target="1">
+      <data key="d21">14</data>
+    </edge>
+    <edge source="20" target="1">
+      <data key="d21">2</data>
+    </edge>
+    <edge source="21" target="1">
+      <data key="d21">1</data>
+    </edge>
+    <edge source="22" target="1">
+      <data key="d21">1</data>
+    </edge>
+    <edge source="23" target="1">
+      <data key="d21">2</data>
+    </edge>
+    <edge source="24" target="1">
+      <data key="d21">1</data>
+    </edge>
+    <edge source="25" target="1">
+      <data key="d21">1</data>
+    </edge>
+    <edge source="26" target="1">
+      <data key="d21">4</data>
+    </edge>
+    <edge source="27" target="1">
+      <data key="d21">1</data>
+    </edge>
+    <edge source="28" target="1">
+      <data key="d21">2</data>
+    </edge>
+    <edge source="29" target="1">
+      <data key="d21">1</data>
+    </edge>
+    <edge source="29" target="37">
+      <data key="d21">1</data>
+    </edge>
+    <edge source="37" target="38">
+      <data key="d21">1</data>
+    </edge>
+    <edge source="37" target="39">
+      <data key="d21">3</data>
+    </edge>
+    <edge source="30" target="1">
+      <data key="d21">1</data>
+    </edge>
+    <edge source="31" target="1">
+      <data key="d21">2</data>
+    </edge>
+    <edge source="32" target="1">
+      <data key="d21">2</data>
+    </edge>
+    <edge source="33" target="1">
+      <data key="d21">1</data>
+    </edge>
+    <edge source="34" target="1">
+      <data key="d21">1</data>
+    </edge>
+    <edge source="35" target="1">
+      <data key="d21">1</data>
+    </edge>
+    <edge source="36" target="1">
+      <data key="d21">2</data>
+    </edge>
+    <edge source="47" target="46">
+      <data key="d21">2</data>
+    </edge>
+    <edge source="48" target="1">
+      <data key="d21">2</data>
+    </edge>
+    <edge source="49" target="41">
+      <data key="d21">2</data>
+    </edge>
+    <edge source="49" target="50">
+      <data key="d21">1</data>
+    </edge>
+    <edge source="49" target="53">
+      <data key="d21">1</data>
+    </edge>
+    <edge source="50" target="41">
+      <data key="d21">1</data>
+    </edge>
+    <edge source="51" target="1">
+      <data key="d21">3</data>
+    </edge>
+    <edge source="51" target="41">
+      <data key="d21">1</data>
+    </edge>
+    <edge source="51" target="52">
+      <data key="d21">1</data>
+    </edge>
+    <edge source="51" target="53">
+      <data key="d21">9</data>
+    </edge>
+    <edge source="51" target="54">
+      <data key="d21">1</data>
+    </edge>
+    <edge source="51" target="72">
+      <data key="d21">1</data>
+    </edge>
+    <edge source="54" target="41">
+      <data key="d21">1</data>
+    </edge>
+    <edge source="53" target="41">
+      <data key="d21">1</data>
+    </edge>
+    <edge source="55" target="1">
+      <data key="d21">52</data>
+    </edge>
+    <edge source="55" target="40">
+      <data key="d21">1</data>
+    </edge>
+    <edge source="55" target="41">
+      <data key="d21">18</data>
+    </edge>
+    <edge source="55" target="72">
+      <data key="d21">5</data>
+    </edge>
+    <edge source="55" target="73">
+      <data key="d21">1</data>
+    </edge>
+    <edge source="60" target="1">
+      <data key="d21">8</data>
+    </edge>
+    <edge source="60" target="41">
+      <data key="d21">1</data>
+    </edge>
+    <edge source="60" target="57">
+      <data key="d21">6</data>
+    </edge>
+    <edge source="60" target="61">
+      <data key="d21">4</data>
+    </edge>
+    <edge source="16" target="1">
+      <data key="d21">1</data>
+    </edge>
+    <edge source="67" target="1">
+      <data key="d21">1</data>
+    </edge>
+    <edge source="63" target="1">
+      <data key="d21">1</data>
+    </edge>
+    <edge source="65" target="1">
+      <data key="d21">18</data>
+    </edge>
+    <edge source="65" target="63">
+      <data key="d21">1</data>
+    </edge>
+    <edge source="65" target="66">
+      <data key="d21">1</data>
+    </edge>
+    <edge source="68" target="1">
+      <data key="d21">2</data>
+    </edge>
+    <data key="d0">https://github.com/javalin/javalin.git</data>
+    <data key="d1">1.0.0</data>
+    <data key="d2">3.14.3 (main, Feb 13 2026, 15:31:44) [GCC 15.2.1 20260209]</data>
+    <data key="d3">Linux-6.18.9-arch1-2-x86_64-with-glibc2.43</data>
+    <data key="d4">0.13.0</data>
+    <data key="d5">3.6.1</data>
+    <data key="d6">5d0b39be4c690e8fb401a8916bd761f1e57a2bab000e9926a884c5eb6a29f6a9</data>
+    <data key="d7">2026-02-23T14:04:26.414305+00:00</data>
+    <data key="d8">9c3461f16e3fbfcdbf9398a1f7c9e6eca6f0a2d4</data>
+    <data key="d9">74</data>
+    <data key="d10">69</data>
+    <data key="d11">62</data>
+    <data key="d12">5</data>
+    <data key="d13">True</data>
+    <data key="d14">True</data>
+  </graph>
+</graphml>

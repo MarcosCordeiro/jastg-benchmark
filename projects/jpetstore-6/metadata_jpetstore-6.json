@@ -1,0 +1,17 @@
+{
+  "project_url": "https://github.com/mybatis/jpetstore-6.git",
+  "jastg_version": "1.0.0",
+  "python_version": "3.14.3 (main, Feb 13 2026, 15:31:44) [GCC 15.2.1 20260209]",
+  "platform": "Linux-6.18.9-arch1-2-x86_64-with-glibc2.43",
+  "javalang_version": "0.13.0",
+  "networkx_version": "3.6.1",
+  "config_hash": "40a80e9f4c257036e55a1a5e0343ec978ebaff44df5e807611408dd6fec93650",
+  "run_date": "2026-02-23T14:04:26.702394+00:00",
+  "commit_hash": "41207bd96c35dce3e746d4af0fdf343f4560ea68",
+  "num_classes": 43,
+  "num_edges": 98,
+  "total_java_files": 43,
+  "parse_errors": 0,
+  "directed": true,
+  "weighted": true
+}
