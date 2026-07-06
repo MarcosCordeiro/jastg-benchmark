@@ -1,29 +1,30 @@
 cff-version: 1.2.0
 message: "If you use this dataset, please cite it as below."
 type: dataset
-title: "JASTG Structural Graph Benchmark v1.0"
-version: 1.0.0
-date-released: "2026-02-23"
-doi: 10.5281/zenodo.18744313
-url: https://doi.org/10.5281/zenodo.18744313 
+title: "JASTG Structural Graph Benchmark"
+version: 1.0.1
+date-released: "2026-07-06"
+doi: 10.5281/zenodo.18744312
+url: "https://doi.org/10.5281/zenodo.18744312"
+repository-code: "https://github.com/MarcosCordeiro/jastg-benchmark"
+license: CC-BY-4.0
 abstract: >
-  The JASTG Structural Graph Benchmark v1.0 is a curated collection of 21 structural
-  graphs extracted from well-known open-source Java projects. Each graph was generated
-  using the JASTG (Java AST Structural Graph) tool, which performs static analysis of
-  Java source code to produce weighted, directed graphs in which nodes represent classes
-  and edges represent structural dependencies derived from the abstract syntax tree (AST).
-  The benchmark is intended to support research in software modularity analysis,
-  community detection, graph-based clustering, and software architecture recovery.
-  All graphs are provided in GraphML format and are accompanied by structured JSON
-  metadata files describing project provenance, extraction parameters, and graph
-  topology statistics.
+  The JASTG Structural Graph Benchmark is a curated collection of 21
+  structural dependency graphs and object-oriented metrics extracted from
+  well-known open-source Java projects. Each graph was generated using the
+  JASTG (Java AST Structural Graph) tool, which performs static AST-based
+  analysis of Java source code to produce weighted, directed graphs in
+  which nodes represent classes (carrying LCOM4, CBO, RFC, NOM, and NOA
+  metrics as attributes) and edges represent explicit typed structural
+  dependencies. Each graph embeds full run provenance, and every project
+  is frozen at a fixed commit. The benchmark supports research in software
+  modularity analysis, community detection, graph-based clustering, and
+  software architecture recovery.
 authors:
-  - family-names: "Cordeiro de Brito Jr."
+  - family-names: "Cordeiro de Brito Jr"
     given-names: "Marcos"
-    orcid: ""
-  - family-names: "da Silva"
+  - family-names: "Silva"
     given-names: "Leandro Augusto"
-    orcid: ""
 keywords:
   - software engineering
   - structural graphs
@@ -34,18 +35,25 @@ keywords:
   - graph benchmark
   - software architecture
   - abstract syntax tree
-  - open-source software
-license: CC-BY-4.0
-repository-code: "https://github.com/marcoscbrito/jastg-benchmark-v1"
-url: "https://zenodo.org/record/XXXXXXX"
+  - reproducibility
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.XXXXXXX"
-    description: "Zenodo DOI for JASTG Structural Graph Benchmark v1.0"
+    value: "10.5281/zenodo.18744312"
+    description: "Concept DOI (resolves to the latest version)"
+  - type: doi
+    value: "10.5281/zenodo.21221557"
+    description: "Version DOI for v1.0.1"
+  - type: doi
+    value: "10.5281/zenodo.18744313"
+    description: "Version DOI for v1.0.0"
 references:
   - type: software
     title: "JASTG: Java AST Structural Graph"
+    version: "1.0.0"
+    doi: 10.5281/zenodo.18749599
+    repository-code: "https://github.com/MarcosCordeiro/jastg"
     authors:
-      - family-names: "Cordeiro de Brito Jr."
+      - family-names: "Cordeiro de Brito Jr"
         given-names: "Marcos"
-    url: "https://github.com/marcoscbrito/jastg"
+      - family-names: "Silva"
+        given-names: "Leandro Augusto"
