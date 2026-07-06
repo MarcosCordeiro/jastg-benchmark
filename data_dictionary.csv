@@ -1,0 +1,43 @@
+file,field,type,description
+benchmark_summary.csv,project_name,string,Short identifier of the analyzed system (matches the directory name under projects/)
+benchmark_summary.csv,repository_url,string,Public GitHub URL of the source repository
+benchmark_summary.csv,license,string,SPDX license identifier of the analyzed system
+benchmark_summary.csv,commit_hash,string,Full SHA-1 hash of the analyzed Git commit
+benchmark_summary.csv,release_tag,string,Upstream release tag when the commit corresponds to a tagged release; empty otherwise (optional)
+benchmark_summary.csv,extraction_date,date,Date of graph extraction in ISO 8601 format (YYYY-MM-DD)
+benchmark_summary.csv,jastg_version,string,Version of JASTG used for extraction
+benchmark_summary.csv,total_java_files,integer,Number of .java source files found under the project tree
+benchmark_summary.csv,parse_errors,integer,Number of .java files that failed to parse with javalang and were excluded from the graph
+benchmark_summary.csv,number_of_classes,integer,Number of nodes (classes and interfaces including inner classes) in the graph
+benchmark_summary.csv,number_of_edges,integer,Number of directed dependency edges in the graph
+benchmark_summary.csv,graph_density,float,Density of the directed graph
+benchmark_summary.csv,average_degree,float,Mean total degree (in-degree plus out-degree) over all nodes
+benchmark_summary.csv,maximum_degree,integer,Highest total degree among all nodes
+projects.csv,project_name,string,Short identifier of the system to analyze
+projects.csv,repository_url,string,Public GitHub URL to clone
+projects.csv,license,string,SPDX license identifier of the system
+projects.csv,release_tag,string,Upstream release tag to check out when applicable; empty otherwise (optional)
+projects.csv,commit_hash,string,Full SHA-1 hash of the commit to check out
+graph_<project>.graphml,label,string (node),Class identifier in the form <project>/<fully.qualified.ClassName>; inner classes use the $ convention (Outer$Inner)
+graph_<project>.graphml,LCOM4,long (node),Lack of Cohesion of Methods v4: weakly connected components in the method-attribute graph
+graph_<project>.graphml,CBO,long (node),Coupling Between Objects: distinct internal classes depended on (lower bound; external library classes are not counted)
+graph_<project>.graphml,RFC,long (node),Response For a Class: NOM plus distinct invoked method names (lower bound; call targets are not type-resolved)
+graph_<project>.graphml,NOM,long (node),Number of Methods including constructors
+graph_<project>.graphml,NOA,long (node),Number of Attributes (field declarators)
+graph_<project>.graphml,weight,long (edge),Number of distinct typed dependency occurrences from source class to target class
+graph_<project>.graphml,(graph-level),mixed (graph),All provenance fields from metadata_<project>.json embedded in the <graph> element (self-contained file)
+metadata_<project>.json,project_url,string,Git URL of the analyzed repository
+metadata_<project>.json,jastg_version,string,JASTG version used for extraction
+metadata_<project>.json,python_version,string,Python interpreter version used during extraction
+metadata_<project>.json,platform,string,Operating system and architecture string of the extraction environment
+metadata_<project>.json,javalang_version,string,Version of the javalang parser
+metadata_<project>.json,networkx_version,string,Version of the networkx graph library
+metadata_<project>.json,config_hash,string,SHA-256 digest of the analysis configuration (domains and paths; graph mode; qualifier heuristic)
+metadata_<project>.json,run_date,datetime,Extraction timestamp in ISO 8601 format with UTC offset
+metadata_<project>.json,commit_hash,string,Full SHA-1 hash of the analyzed Git commit
+metadata_<project>.json,num_classes,integer,Number of nodes in the exported graph
+metadata_<project>.json,num_edges,integer,Number of edges in the exported graph
+metadata_<project>.json,total_java_files,integer,Number of .java files found under the analyzed tree
+metadata_<project>.json,parse_errors,integer,Number of .java files that failed to parse and were excluded
+metadata_<project>.json,directed,boolean,Whether the exported graph is directed
+metadata_<project>.json,weighted,boolean,Whether edge weights are exported
